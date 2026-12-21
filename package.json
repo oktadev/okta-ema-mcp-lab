@@ -1,5 +1,5 @@
 {
-  "name": "mcp-lab",
+  "name": "okta-ema-mcp-lab",
   "private": true,
   "type": "module",
   "workspaces": [
