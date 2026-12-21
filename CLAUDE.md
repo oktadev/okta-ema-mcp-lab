@@ -1,4 +1,4 @@
-# mcp-lab: Tube MCP server, made XAA-ready
+# okta-ema-mcp-lab: Tube MCP server, made XAA-ready
 
 Lab project. `server/` is a London Tube MCP server that must become an OAuth **Resource App** for the [xaa.dev](https://xaa.dev) playground (Cross App Access). It only **verifies** tokens; the Authorization Server (`https://auth.resource.xaa.dev`) issues them. Do not build login.
 

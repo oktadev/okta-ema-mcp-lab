@@ -3,7 +3,7 @@
 A London Tube [MCP](https://modelcontextprotocol.io) server and a minimal client. Check line status, plan journeys, translate Cockney slang and manage an Oyster card.
 
 ```
-mcp-lab/
+okta-ema-mcp-lab/
 ├── server/   MCP server (Express, Streamable HTTP)
 └── client/   Minimal MCP client
 ```
